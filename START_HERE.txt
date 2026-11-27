@@ -1,0 +1,14 @@
+START HERE - DO THESE STEPS IN ORDER
+
+1) MySQL Workbench: run database/schema.sql.
+2) Workbench: run database/sample_data.sql ONCE only.
+3) Workbench: run database/queries.sql (run/select individual queries if needed).
+4) Workbench: run database/advanced.sql.
+5) Use database/transactions_demo.sql for the transaction/savepoint/rollback demonstration. If delimiter scripts fail, run the whole script (not line-by-line).
+6) VS Code terminal at project root: python -m pip install -r requirements.txt
+7) Edit app/config.py and replace CHANGE_ME with your MySQL password.
+8) VS Code terminal: python app/main.py
+9) MongoDB service must be running; VS Code terminal: python nosql/evidence.py
+10) Capture screenshots and fill report/REPORT_TEMPLATE.md.
+
+Sample data script is not idempotent. Do not run it twice unless you reset the database first.
